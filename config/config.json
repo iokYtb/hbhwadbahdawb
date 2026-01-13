@@ -1,0 +1,20 @@
+{
+    "token": "MTExNTAyNjY1MDIxNjc5NjE4MQ.GCZSr4.5twLxNyHyBsz6ZYOXxBtBsBVoSYzELfVZbEpwM",
+    "prefix": "-",
+    "remote-users": [1115026650216796181],
+    "autoreply": {
+        "messages": [
+            "TRCINV",
+            "https://discord.gg/m5zsvtQuBw"
+        ],
+        "channels": [],
+        "users": []
+    },
+    "afk": {
+        "enabled": false,
+        "message": "Je suis actuellement AFK fais un ticket"
+    },
+    "copycat": {
+        "users": []
+    }
+}
